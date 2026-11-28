@@ -15,29 +15,44 @@
  */
 class Solution {
 
-    // BST ke saare elements ko sorted order mein store karne ke liye ArrayList use kiye hai
-    ArrayList<Integer> arr = new ArrayList<>();
-
     public int kthSmallest(TreeNode root, int k) {
 
-        // Inorder traversal se BST ke saare elements ArrayList mein store honge
-        inorder(root);
+        // Nodes ko Inorder traversal ke liye temporarily store karne ke liye Stack use kiye hai
+        Stack<TreeNode> s = new Stack<>();
 
-        // ArrayList mein kth smallest element (k-1) index par milega
-        return arr.get(k-1);
-    }
+        // Traversal starts from root node
+        TreeNode current = root;
 
-    public void inorder(TreeNode root) {
-        if(root == null) {
-            return;
+        // Abhi tak kitne node vist kiya hai, uska count hai yeah 
+        int count = 0;
+
+        // Jab tak current node available hai ya Stack mein pending nodes hain
+        while (!s.isEmpty() || current != null) {
+
+            // Current subtree ke leftmost node tak pahunchne ke liye yeah loop use ho raha hai 
+            while (current != null) {
+                s.push(current);
+
+                // Left subtree mein move karo
+                current = current.left;
+            }
+
+            // Stack se next smallest node ko pop karke visit karo
+            current = s.pop();
+
+            // visited nodes ka count inc. ho raha hai
+            count++;
+
+            if (count == k) {
+                return current.val;
+
+            }
+
+            // current node le right subtree me jao
+            current = current.right;
         }
 
-        inorder(root.left);
-
-        // Current node ki value ArrayList mein store karo
-        arr.add(root.val);
-
-        inorder(root.right);
         
+        return -1;
     }
 }
