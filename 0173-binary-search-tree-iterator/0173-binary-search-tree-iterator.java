@@ -15,9 +15,11 @@
  */
 class BSTIterator {
 
+    // Stack to store nodes in sorted (in-order) manner
     private Stack<TreeNode> s = new Stack<>();
 
     /* HELPER FUNCTION */
+    // push current node and all its left children into stack
     private void storeLeftNodes(TreeNode root) {
         while(root != null) {
             s.push(root);
@@ -32,9 +34,11 @@ class BSTIterator {
         storeLeftNodes(root);
     }
     
+    // Return the next smallest element and process its right subtree
     public int next() {
-        TreeNode ans = s.pop();
+        TreeNode ans = s.pop(); // Get the smallest node from top
 
+        // If right child exists, push all its left nodes to stack
         if(ans.right != null ){
             storeLeftNodes(ans.right);
         }
