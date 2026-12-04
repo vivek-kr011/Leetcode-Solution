@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/vivekkr620/DSA-Practice/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/vivekkr620/DSA-Practice/tree/master/0567-permutation-in-string) |
 | [0686-repeated-string-match](https://github.com/vivekkr620/DSA-Practice/tree/master/0686-repeated-string-match) |
+| [1143-longest-common-subsequence](https://github.com/vivekkr620/DSA-Practice/tree/master/1143-longest-common-subsequence) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/vivekkr620/DSA-Practice/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Sliding Window
 |  |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/vivekkr620/DSA-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/vivekkr620/DSA-Practice/tree/master/0131-palindrome-partitioning) |
 | [0509-fibonacci-number](https://github.com/vivekkr620/DSA-Practice/tree/master/0509-fibonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/vivekkr620/DSA-Practice/tree/master/1143-longest-common-subsequence) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/vivekkr620/DSA-Practice/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Greedy
 |  |
@@ -593,4 +595,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/vivekkr620/DSA-Practice/tree/master/0173-binary-search-tree-iterator) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/vivekkr620/DSA-Practice/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
