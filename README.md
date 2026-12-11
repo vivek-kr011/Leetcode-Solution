@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/vivekkr620/DSA-Practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/vivekkr620/DSA-Practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/vivekkr620/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/vivekkr620/DSA-Practice/tree/master/0322-coin-change) |
 | [0485-max-consecutive-ones](https://github.com/vivekkr620/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/vivekkr620/DSA-Practice/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/vivekkr620/DSA-Practice/tree/master/0496-next-greater-element-i) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vivekkr620/DSA-Practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vivekkr620/DSA-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/vivekkr620/DSA-Practice/tree/master/0131-palindrome-partitioning) |
+| [0322-coin-change](https://github.com/vivekkr620/DSA-Practice/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/vivekkr620/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/vivekkr620/DSA-Practice/tree/master/1143-longest-common-subsequence) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/vivekkr620/DSA-Practice/tree/master/1483-kth-ancestor-of-a-tree-node) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/vivekkr620/DSA-Practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/vivekkr620/DSA-Practice/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vivekkr620/DSA-Practice/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0322-coin-change](https://github.com/vivekkr620/DSA-Practice/tree/master/0322-coin-change) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vivekkr620/DSA-Practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/vivekkr620/DSA-Practice/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/vivekkr620/DSA-Practice/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -615,4 +618,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/vivekkr620/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/vivekkr620/DSA-Practice/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/vivekkr620/DSA-Practice/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
