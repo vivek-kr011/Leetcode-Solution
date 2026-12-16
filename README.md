@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/vivekkr620/DSA-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/vivekkr620/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/vivekkr620/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0207-course-schedule](https://github.com/vivekkr620/DSA-Practice/tree/master/0207-course-schedule) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/vivekkr620/DSA-Practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vivekkr620/DSA-Practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vivekkr620/DSA-Practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -463,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/vivekkr620/DSA-Practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/vivekkr620/DSA-Practice/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vivekkr620/DSA-Practice/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0207-course-schedule](https://github.com/vivekkr620/DSA-Practice/tree/master/0207-course-schedule) |
 | [0322-coin-change](https://github.com/vivekkr620/DSA-Practice/tree/master/0322-coin-change) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vivekkr620/DSA-Practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/vivekkr620/DSA-Practice/tree/master/0733-flood-fill) |
@@ -619,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/vivekkr620/DSA-Practice/tree/master/0207-course-schedule) |
 | [1971-find-if-path-exists-in-graph](https://github.com/vivekkr620/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Knapsack Problem
 |  |
@@ -630,4 +633,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/vivekkr620/DSA-Practice/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/vivekkr620/DSA-Practice/tree/master/0518-coin-change-ii) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/vivekkr620/DSA-Practice/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/vivekkr620/DSA-Practice/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
