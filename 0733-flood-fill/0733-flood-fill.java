@@ -6,6 +6,7 @@ class Solution {
             return;
         }
 
+        // Mark as visited and change the color to prevent infinite recursion
         vis[sr][sc] = true;
         image[sr][sc] = color;
 
